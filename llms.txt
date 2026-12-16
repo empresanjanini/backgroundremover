@@ -1,0 +1,24 @@
+# backgroundremover
+
+> Background Remover lets you Remove Background from images and video using AI with a simple command line interface that is free and open source
+
+## Documentation
+
+- [README](README.md): project overview and primary usage documentation.
+- [CONTRIBUTING.md](CONTRIBUTING.md): contribution workflow.
+
+## Technology
+
+- Python.
+
+## Project structure
+
+- `backgroundremover/`.
+- `examplefiles/`.
+- `models/`.
+- `olddist/`.
+
+## Repository
+
+- [GitHub repository](https://github.com/empresanjanini/backgroundremover)
+- Default branch: `main`.
